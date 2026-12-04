@@ -1,0 +1,5 @@
+Read the .md file with the most recent date
+
+Proofread the file, and provide copy edits. Focus on grammar, syntax, and prose clarity.
+
+Provide each edit as a suggestion one at a time, and I will approve/reject accordingly. 
