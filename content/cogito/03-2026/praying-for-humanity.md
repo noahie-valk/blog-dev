@@ -23,7 +23,9 @@ But like Father Lazarus said, my prayers can help all of humanity.
 
 This isn't to say that God keeps any kind of score. His judgment will always be beyond our understanding. But the most important thing is to stay aligned with Him by keeping our hearts pursuant in prayer. It's a constant act of calibration, and it can be easy to forget about God's infinite love and mercy. In spite of that, prayer is one of the most accessible divine actions we can perform. Any time, in any place, and under any circumstance, we can always reach out to Christ and pray. Whether it be out loud or silently in our minds, in public or in private, in church or a dive bar, God hears all of it and wants only the best for us. Even if we can't fully see the road ahead, we can keep Psalm 119:105 in our minds and hearts:
 
-"Your word is a lamp to my feet, and a light to my path."
+> "Your word is a lamp to my feet, and a light to my path."
+
+> —Psalm 119:105
 
 [Reply by email](mailto:noahie@fastmail.com)
 
